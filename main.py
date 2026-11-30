@@ -52,7 +52,7 @@ def choose_model(model_name, op):
         raise Exception(f'No such model: {model_name}!')
 
 if __name__ == '__main__':
-    cfg = yaml.safe_load(Path('condif/train.yaml'))
+    cfg = yaml.safe_load(Path('config/train.yaml').read_text())
     parser = ArgumentParser()
     parser.add_argument('--round', type=int, default=0, help='use the index of row in orders to keep the data identically')
     parser.add_argument('--device', type=str, default='cpu', help='cuda|cpu')

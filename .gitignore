@@ -1,6 +1,16 @@
+# data, checkpoints and outputs are not distributed
+data/
+checkpoints/*
+!checkpoints/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.parquet
+*.csv
+*.pkl
+*.pth
+*.pth.tar
+
+# local helpers and caches
 utils/visualization.py
-data/raw/osm_TX/*
-!data/raw/osm_TX/.gitkeep
-data/raw/flow_files/*.csv
-*.ipynb
-checkpoints/*.pth.tar
+__pycache__/
+.ipynb_checkpoints/
